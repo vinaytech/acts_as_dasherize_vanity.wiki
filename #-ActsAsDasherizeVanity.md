@@ -64,11 +64,11 @@ Than it will work.
 ### Url in view pages
 for user
 
-<%= link_to 'Dasherize Vanity Url', user_path(user.dasherize_vanity), class: 'link' %>
+    <%= link_to 'Dasherize Vanity Url', user_path(user.dasherize_vanity), class: 'link' %>
 
 for product
 
-<%= link_to 'Dasherize Vanity Url', product_path(product.product_dasherize_vanity_url), class: 'link' %>
+    <%= link_to 'Dasherize Vanity Url', product_path(product.product_dasherize_vanity_url), class: 'link' %>
 
 
 ### In controller 
