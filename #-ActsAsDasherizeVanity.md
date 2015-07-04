@@ -3,9 +3,20 @@ Welcome to the **acts_as_dasherize_vanity** wiki!
 
 This "acts_as" extension provides the capabilities a application to allow to generate meaning full dasherize vanity urls for SEO perpose.
 
-**Implementation:**
+## Installation    
+
 Gemfile:
 gem 'acts_as_dasherize_vanity'
+
+And then execute:
+
+    $ bundle
+
+Or install it yourself as:
+
+    $ gem install acts_as_dasherize_vanity
+                                              
+## Usage
 
 ### Models:
 
@@ -89,3 +100,12 @@ https://rubygems.org/gems/acts_as_dasherize_vanity
 https://github.com/vinaytech/acts_as_dasherize_vanity
 ## Sample app on github
 https://github.com/vinaytech/rails_sample_app_acts_as_dasherize_vanity  
+
+
+## Contributing
+
+1. Fork it ( https://github.com/[my-github-username]/acts_as_dasherize_vanity/fork )
+2. Create your feature branch (`git checkout -b my-new-feature`)
+3. Commit your changes (`git commit -am 'Add some feature'`)
+4. Push to the branch (`git push origin my-new-feature`)
+5. Create a new Pull Request      
