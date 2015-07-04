@@ -25,7 +25,7 @@ class User < ActiveRecord::Base
   acts_as_dasherize_vanity
 end
 
-Than it will work
+###Than it will work
 
 If have product model and need to apply in Product model on custom field than need to add 2 field custom field in products table
 
@@ -62,20 +62,24 @@ for product
 
 ### In controller 
 
-def set_product    
+def set_product 
+   
  if params[:id].is_number?
    @product = Product.where("id = ?",params[:id]).first 
  else 
    @product = Product.where("product_dasherize_vanity_url = ?",params[:id]).first   
  end
+
 end   
 
-def set_user   
+def set_user 
+  
   if params[:id].is_number?
     @user = User.where("id = ?",params[:id]).first 
    else 
      @user = User.where("dasherize_vanity= ?",params[:id],params[:id]).first   
-  end
+   end
+
 end 
 
 ## publish in rubygems
