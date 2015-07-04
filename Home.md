@@ -7,7 +7,7 @@ This "acts_as" extension provides the capabilities a application to allow to gen
 Gemfile:
 gem 'acts_as_dasherize_vanity'
 
-Models:
+### Models:
 
 If need to apply in User model on default field than need to add 2 field in users table
 default field: 
@@ -41,20 +41,26 @@ acts_as_dasherize_vanity({ initial_column: "product_name", dasherize_vanity_colu
 Example
 
 class Product < ActiveRecord::Base  
-  acts_as_dasherize_vanity({ initial_column: "product_name", dasherize_vanity_column: "product_dasherize_vanity_url" })
+  
+  acts_as_dasherize_vanity({ initial_column: "product_name", dasherize_vanity_column:
+"product_dasherize_vanity_url" })
+
 end
 
 Than it will work.
 
-Next How to generate url in view pages
+**Next How to generate url in view pages**
 
 for user
+
 <%= link_to 'Dasherize Vanity Url', user_path(user.dasherize_vanity), class: 'link' %>
+
 for product
+
 <%= link_to 'Dasherize Vanity Url', product_path(product.product_dasherize_vanity_url), class: 'link' %>
 
 
-In controller 
+### In controller 
 
 def set_product    
  if params[:id].is_number?
