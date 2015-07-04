@@ -21,8 +21,10 @@ acts_as_dasherize_vanity
 
 Example:
 
-class User < ActiveRecord::Base 
+class User < ActiveRecord::Base
+ 
     acts_as_dasherize_vanity
+
 end
 
 Than it will work
